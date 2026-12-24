@@ -1,0 +1,14 @@
+﻿# ESP-IDF build output
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+.venv/
