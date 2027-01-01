@@ -1,0 +1,74 @@
+# GL1 clang-format config. Applies to every C file in the repo, because
+# clang-format searches upward from each file for the nearest .clang-format.
+# The rules are explained in CODING_GUIDELINES.md (section "C style").
+---
+Language: Cpp
+BasedOnStyle: LLVM
+
+# Whitespace
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ContinuationIndentWidth: 4
+IndentCaseLabels: true
+IndentPPDirectives: None
+PointerAlignment: Right
+SpaceBeforeParens: ControlStatements
+SpacesBeforeTrailingComments: 2
+
+# Line length
+ColumnLimit: 100
+PenaltyExcessCharacter: 1000000
+
+# Blank lines
+MaxEmptyLinesToKeep: 2
+KeepEmptyLinesAtTheStartOfBlocks: false
+InsertNewlineAtEOF: true
+
+# Braces: own line for functions, same line for everything else,
+# "else" starts on a new line, and braces are added to one-line bodies
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+  AfterControlStatement: Never
+  AfterEnum: false
+  AfterStruct: false
+  AfterUnion: false
+  AfterExternBlock: false
+  BeforeElse: true
+  BeforeWhile: false
+  SplitEmptyFunction: true
+  SplitEmptyRecord: false
+InsertBraces: true
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortEnumsOnASingleLine: false
+
+# Breaking long lines
+BreakBeforeBinaryOperators: NonAssignment
+AlignAfterOpenBracket: Align
+AlignOperands: AlignAfterOperator
+BinPackArguments: true
+BinPackParameters: true
+AlwaysBreakAfterReturnType: None
+
+# Vertical alignment
+AlignConsecutiveMacros: Consecutive
+AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveBitFields: Consecutive
+AlignConsecutiveDeclarations: None
+AlignEscapedNewlines: Left
+AlignTrailingComments:
+  Kind: Always
+  OverEmptyLines: 0
+
+# Includes: keep the groups as written, sort inside each group
+IncludeBlocks: Preserve
+SortIncludes: CaseSensitive
+
+# Leave comment text alone (datasheet references, ASCII diagrams)
+ReflowComments: false
+...
